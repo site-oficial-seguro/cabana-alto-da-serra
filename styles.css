@@ -1304,3 +1304,20 @@ span.flatpickr-weekday {
 .flatpickr-day.flatpickr-disabled:hover {
   color: rgba(168, 192, 176, 0.3) !important;
 }
+
+.footer-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.designer-credits a {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+.designer-credits a:hover {
+  color: var(--green-bright);
+}
